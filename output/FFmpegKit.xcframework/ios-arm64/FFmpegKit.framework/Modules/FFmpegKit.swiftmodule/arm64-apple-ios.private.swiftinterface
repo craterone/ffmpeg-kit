@@ -1,0 +1,115 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.4 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
+// swift-module-flags: -target arm64-apple-ios18.0 -enable-objc-interop -enable-library-evolution -swift-version 6 -Osize -module-name FFmpegKit
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
+import Foundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public struct AudioFileInfo : Swift.Sendable, Swift.Equatable, Swift.Hashable, Swift.CustomStringConvertible {
+  public let url: Foundation.URL
+  public let duration: Foundation.TimeInterval
+  public let sampleRate: Swift.Int
+  public let channels: Swift.Int
+  public let bitRate: Swift.Int64
+  public let fileSize: Swift.Int64
+  public let audioStreamIndex: Swift.Int
+  public let codecName: Swift.String
+  public let formatName: Swift.String
+  public let sampleFormatName: Swift.String
+  public init(url: Foundation.URL, duration: Foundation.TimeInterval, sampleRate: Swift.Int, channels: Swift.Int, bitRate: Swift.Int64, fileSize: Swift.Int64, audioStreamIndex: Swift.Int, codecName: Swift.String, formatName: Swift.String, sampleFormatName: Swift.String)
+  public var formattedDuration: Swift.String {
+    get
+  }
+  public var formattedBitRate: Swift.String {
+    get
+  }
+  public var formattedFileSize: Swift.String {
+    get
+  }
+  public var summary: Swift.String {
+    get
+  }
+  public var description: Swift.String {
+    get
+  }
+  public static func == (a: FFmpegKit.AudioFileInfo, b: FFmpegKit.AudioFileInfo) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public struct AudioDecodeOptions : Swift.Sendable, Swift.Equatable, Swift.Hashable {
+  public var targetSampleRate: Swift.Int
+  public var targetChannels: Swift.Int
+  public var startTime: Foundation.TimeInterval
+  public var duration: Foundation.TimeInterval?
+  public var streamIndex: Swift.Int?
+  public static let whisperDefault: FFmpegKit.AudioDecodeOptions
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(targetSampleRate: Swift.Int = 16_000, targetChannels: Swift.Int = 1, startTime: Foundation.TimeInterval = 0, duration: Foundation.TimeInterval? = nil, streamIndex: Swift.Int? = nil)
+  #endif
+  public static func == (a: FFmpegKit.AudioDecodeOptions, b: FFmpegKit.AudioDecodeOptions) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public struct WhisperAudioData : Swift.Sendable {
+  public let samples: [Swift.Float]
+  public let sampleRate: Swift.Int
+  public let channels: Swift.Int
+  public let info: FFmpegKit.AudioFileInfo
+  public var decodedDuration: Foundation.TimeInterval {
+    get
+  }
+  public init(samples: [Swift.Float], sampleRate: Swift.Int, channels: Swift.Int, info: FFmpegKit.AudioFileInfo)
+}
+public struct AudioChunk : Swift.Sendable {
+  public let samples: [Swift.Float]
+  public let timestamp: Foundation.TimeInterval
+  public let sampleRate: Swift.Int
+  public let channels: Swift.Int
+  public var duration: Foundation.TimeInterval {
+    get
+  }
+  public init(samples: [Swift.Float], timestamp: Foundation.TimeInterval, sampleRate: Swift.Int, channels: Swift.Int)
+}
+public enum AudioDecoderError : Swift.Error, Foundation.LocalizedError, Swift.Sendable, Swift.Equatable {
+  case invalidArgument(Swift.String)
+  case fileNotFound(Foundation.URL)
+  case openFailed(Swift.String)
+  case noAudioStream
+  case unsupportedCodec(Swift.String)
+  case decodeFailed(Swift.String)
+  case cancelled
+  case outOfMemory
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var errorDescription: Swift.String? {
+    get
+  }
+  #endif
+  public static func == (a: FFmpegKit.AudioDecoderError, b: FFmpegKit.AudioDecoderError) -> Swift.Bool
+}
+public enum FFmpegAudioDecoder {
+  public static var ffmpegVersion: Swift.String {
+    get
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func probe(url: Foundation.URL, streamIndex: Swift.Int? = nil) throws -> FFmpegKit.AudioFileInfo
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func decodeForWhisper(url: Foundation.URL, options: FFmpegKit.AudioDecodeOptions = .whisperDefault, onProgress: (@Sendable (Swift.Double) -> Swift.Void)? = nil, shouldAbort: (@Sendable () -> Swift.Bool)? = nil) throws -> FFmpegKit.WhisperAudioData
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func decodeForWhisper(url: Foundation.URL, options: FFmpegKit.AudioDecodeOptions = .whisperDefault, onProgress: (@Sendable (Swift.Double) -> Swift.Void)? = nil) async throws -> FFmpegKit.WhisperAudioData
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @discardableResult
+  public static func decodeChunks(url: Foundation.URL, chunkDuration: Foundation.TimeInterval = 30.0, options: FFmpegKit.AudioDecodeOptions = .whisperDefault, onProgress: (@Sendable (Swift.Double) -> Swift.Void)? = nil, shouldAbort: (@Sendable () -> Swift.Bool)? = nil, onChunk: @escaping (_ samples: [Swift.Float], _ timestamp: Foundation.TimeInterval) -> Swift.Bool) throws -> FFmpegKit.AudioFileInfo
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func audioChunks(url: Foundation.URL, chunkDuration: Foundation.TimeInterval = 30.0, options: FFmpegKit.AudioDecodeOptions = .whisperDefault, onProgress: (@Sendable (Swift.Double) -> Swift.Void)? = nil) -> _Concurrency.AsyncThrowingStream<FFmpegKit.AudioChunk, any Swift.Error>
+  #endif
+}

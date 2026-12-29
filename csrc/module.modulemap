@@ -1,0 +1,4 @@
+module FFmpegKitInternal {
+    header "ff_audio_decoder.h"
+    export *
+}

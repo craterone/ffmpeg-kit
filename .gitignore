@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+.build_tmp/
+.swiftpm/
+ffmpeg-5.1.11/
+ffmpeg-*.tar.gz
+ffmpeg-*.tar.bz2
+ffmpeg-*.tar.xz
