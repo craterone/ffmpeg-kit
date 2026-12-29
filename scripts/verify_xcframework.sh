@@ -246,6 +246,18 @@ struct VerifyRunner {
             let asyncAudio = try await FFmpegAudioDecoder.decodeForWhisper(url: wavURL)
             assertTrue(asyncAudio.samples.count == 32000, "Async WAV sample count expected 32000, got \(asyncAudio.samples.count)")
 
+            // 验证异步解码能正确响应外层 Task 取消并抛出 AudioDecoderError.cancelled
+            let cancelledTask = Task {
+                try await FFmpegAudioDecoder.decodeForWhisper(url: wavURL)
+            }
+            cancelledTask.cancel()
+            do {
+                _ = try await cancelledTask.value
+                assertTrue(false, "Expected async decodeForWhisper to throw .cancelled when Task is cancelled")
+            } catch let err as AudioDecoderError {
+                assertTrue(err == .cancelled, "Expected .cancelled for cancelled async Task, got \(err)")
+            }
+
             var streamTotal = 0
             for try await chunk in FFmpegAudioDecoder.audioChunks(url: wavURL, chunkDuration: 0.5) {
                 streamTotal += chunk.samples.count

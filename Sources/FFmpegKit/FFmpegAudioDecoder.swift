@@ -1,6 +1,24 @@
 import Foundation
 internal import FFmpegKitInternal
 
+/// 线程安全的取消标志，用于在 Swift Task 取消与 C 层中止回调之间零竞态同步
+private final class AtomicCancelFlag: @unchecked Sendable {
+    private let lock = NSLock()
+    private var cancelled = false
+
+    var isCancelled: Bool {
+        lock.lock()
+        defer { lock.unlock() }
+        return cancelled
+    }
+
+    func cancel() {
+        lock.lock()
+        cancelled = true
+        lock.unlock()
+    }
+}
+
 /// 用于将 Swift 回调安全桥接到 C 回调函数指针
 private final class DecodeCallbackBridge {
     let onProgress: (@Sendable (Double) -> Void)?
@@ -139,17 +157,25 @@ public enum FFmpegAudioDecoder {
         options: AudioDecodeOptions = .whisperDefault,
         onProgress: (@Sendable (Double) -> Void)? = nil
     ) async throws -> WhisperAudioData {
-        try await withTaskCancellationHandler {
-            try await Task.detached(priority: .userInitiated) {
-                try decodeForWhisper(
-                    url: url,
-                    options: options,
-                    onProgress: onProgress,
-                    shouldAbort: { Task.isCancelled }
-                )
-            }.value
+        if Task.isCancelled {
+            throw AudioDecoderError.cancelled
+        }
+
+        let cancelFlag = AtomicCancelFlag()
+        let worker = Task.detached(priority: .userInitiated) {
+            try decodeForWhisper(
+                url: url,
+                options: options,
+                onProgress: onProgress,
+                shouldAbort: { cancelFlag.isCancelled || Task.isCancelled }
+            )
+        }
+
+        return try await withTaskCancellationHandler {
+            try await worker.value
         } onCancel: {
-            // Task.isCancelled 会在 C 层解码循环中即时触发中止
+            cancelFlag.cancel()
+            worker.cancel()
         }
     }
 
@@ -241,6 +267,7 @@ public enum FFmpegAudioDecoder {
         onProgress: (@Sendable (Double) -> Void)? = nil
     ) -> AsyncThrowingStream<AudioChunk, Error> {
         AsyncThrowingStream { continuation in
+            let cancelFlag = AtomicCancelFlag()
             let worker = Task.detached(priority: .userInitiated) {
                 do {
                     let targetSR = options.targetSampleRate > 0 ? options.targetSampleRate : 16_000
@@ -250,9 +277,9 @@ public enum FFmpegAudioDecoder {
                         chunkDuration: chunkDuration,
                         options: options,
                         onProgress: onProgress,
-                        shouldAbort: { Task.isCancelled },
+                        shouldAbort: { cancelFlag.isCancelled || Task.isCancelled },
                         onChunk: { samples, timestamp in
-                            guard !Task.isCancelled else { return false }
+                            guard !cancelFlag.isCancelled && !Task.isCancelled else { return false }
                             let chunk = AudioChunk(
                                 samples: samples,
                                 timestamp: timestamp,
@@ -269,6 +296,7 @@ public enum FFmpegAudioDecoder {
                 }
             }
             continuation.onTermination = { _ in
+                cancelFlag.cancel()
                 worker.cancel()
             }
         }

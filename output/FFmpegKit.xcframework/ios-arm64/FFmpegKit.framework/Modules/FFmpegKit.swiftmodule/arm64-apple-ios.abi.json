@@ -3396,15 +3396,22 @@
     },
     {
       "filePath": "\/Users\/congchen\/Developer\/projects\/Twig\/code\/ffmpeg-kit\/Sources\/FFmpegKit\/FFmpegAudioDecoder.swift",
+      "kind": "BooleanLiteral",
+      "offset": 277,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/congchen\/Developer\/projects\/Twig\/code\/ffmpeg-kit\/Sources\/FFmpegKit\/FFmpegAudioDecoder.swift",
       "kind": "FloatLiteral",
-      "offset": 6446,
+      "offset": 7032,
       "length": 4,
       "value": "30.0"
     },
     {
       "filePath": "\/Users\/congchen\/Developer\/projects\/Twig\/code\/ffmpeg-kit\/Sources\/FFmpegKit\/FFmpegAudioDecoder.swift",
       "kind": "FloatLiteral",
-      "offset": 9343,
+      "offset": 9929,
       "length": 4,
       "value": "30.0"
     }
