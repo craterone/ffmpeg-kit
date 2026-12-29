@@ -71,10 +71,10 @@ SWIFT
 
 SIM_SDK="$(xcrun --sdk iphonesimulator --show-sdk-path)"
 IOS_SDK="$(xcrun --sdk iphoneos --show-sdk-path)"
-SIM_FW_DIR="${XCFRAMEWORK_PATH}/ios-arm64-simulator"
+SIM_FW_DIR="${XCFRAMEWORK_PATH}/ios-arm64_x86_64-simulator"
 IOS_FW_DIR="${XCFRAMEWORK_PATH}/ios-arm64"
 
-# 同时验证真机切片和模拟器切片的 .swiftinterface 均可正常编译导入
+# 同时验证真机 arm64 与模拟器 x86_64 的 .swiftinterface 及链接兼容性
 xcrun --sdk iphoneos swiftc \
     -target "arm64-apple-ios${MIN_IOS_VERSION}" \
     -sdk "${IOS_SDK}" \
@@ -84,6 +84,16 @@ xcrun --sdk iphoneos swiftc \
     "${VERIFY_DIR}/WhisperStub.swift" \
     "${ROOT_DIR}/WhisperAudioBridge.swift"
 echo "    真机切片 (ios-arm64) Swift 6 接口类型检查：通过"
+
+xcrun --sdk iphonesimulator swiftc \
+    -target "x86_64-apple-ios${MIN_IOS_VERSION}-simulator" \
+    -sdk "${SIM_SDK}" \
+    -swift-version 6 \
+    -typecheck \
+    -F "${SIM_FW_DIR}" \
+    "${VERIFY_DIR}/WhisperStub.swift" \
+    "${ROOT_DIR}/WhisperAudioBridge.swift"
+echo "    模拟器切片 (x86_64-simulator) Swift 6 接口类型检查：通过"
 
 echo "==> [3/4] 编译 iOS 模拟器端到端测试程序..."
 cat > "${VERIFY_DIR}/main.swift" <<'SWIFT'
@@ -294,6 +304,20 @@ xcrun --sdk iphonesimulator swiftc \
     "${ROOT_DIR}/WhisperAudioBridge.swift" \
     "${VERIFY_DIR}/main.swift" \
     -o "${VERIFY_DIR}/verify_runner"
+
+xcrun --sdk iphonesimulator swiftc \
+    -target "x86_64-apple-ios${MIN_IOS_VERSION}-simulator" \
+    -sdk "${SIM_SDK}" \
+    -swift-version 6 \
+    -parse-as-library \
+    -F "${SIM_FW_DIR}" \
+    -framework "${FRAMEWORK_NAME}" \
+    -Xlinker -rpath -Xlinker "${SIM_FW_DIR}" \
+    "${VERIFY_DIR}/WhisperStub.swift" \
+    "${ROOT_DIR}/WhisperAudioBridge.swift" \
+    "${VERIFY_DIR}/main.swift" \
+    -o "${VERIFY_DIR}/verify_runner_x86_64"
+echo "    模拟器 x86_64 完整编译与链接验证：通过"
 
 echo "==> [4/4] 在 iOS 模拟器中运行真实动态库测试..."
 SIM_UDID="$(xcrun simctl list devices available | grep -E "Booted" | head -n 1 | sed -E 's/.*\(([0-9A-F-]+)\).*/\1/' || true)"

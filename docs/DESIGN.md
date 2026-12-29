@@ -16,7 +16,7 @@
 ```mermaid
 flowchart LR
     App["宿主 App / WhisperContext"] --> SwiftAPI["Swift 公开接口层 (FFmpegKit.swiftmodule)"]
-    subgraph XCF["FFmpegKit.xcframework (Dynamic Framework, iOS 18+ arm64)"]
+    subgraph XCF["FFmpegKit.xcframework (Dynamic Framework, iOS 18+ arm64 / x86_64)"]
         SwiftAPI -->|"internal import FFmpegKitInternal"| CBridge["隐藏 C 桥接层 (ff_audio_decoder.c)"]
         CBridge --> AVFormat["libavformat (白名单解封装)"]
         CBridge --> AVCodec["libavcodec (白名单音频解码)"]
@@ -50,8 +50,8 @@ flowchart LR
 - **源码版本**：FFmpeg 5.1.11（LGPL-2.1+，未启用任何 GPL/nonfree 模块）
 - **支持切片**：
   - `ios-arm64`（真机，最低 iOS 18.0）
-  - `ios-arm64-simulator`（Apple Silicon 模拟器，最低 iOS 18.0）
-- **剔除项**：不包含 Intel `x86_64` 架构、不包含任何命令行工具（`ffmpeg/ffprobe`）、不包含网络协议栈（`--disable-network`）、不包含视频/字幕解码器、不包含滤镜/编码器/封装器。
+  - `ios-arm64_x86_64-simulator`（Apple Silicon `arm64` + Intel `x86_64` 通用模拟器，最低 iOS 18.0）
+- **剔除项**：不包含任何命令行工具（`ffmpeg/ffprobe`）、不包含网络协议栈（`--disable-network`）、不包含视频/字幕解码器、不包含滤镜/编码器/封装器；`x86_64` 模拟器编译使用 `--disable-x86asm` 以免依赖外部 `nasm/yasm`。
 
 ### 3.2 白名单模块明细
 
@@ -123,10 +123,10 @@ bash scripts/verify_xcframework.sh
 
 | 指标 | 实测值 |
 | :--- | :--- |
-| **`ios-arm64/FFmpegKit.framework/FFmpegKit`** | **1.05 MB**（`1,099,504` bytes） |
-| **`ios-arm64-simulator/FFmpegKit.framework/FFmpegKit`** | **1.04 MB**（`1,091,608` bytes） |
-| **整个 `output/FFmpegKit.xcframework`（双切片总计）** | **2.4 MB** |
-| **导出符号数量（`nm -gU`）** | 129 个纯 Swift 符号，**0 个 FFmpeg/C 符号泄漏** |
+| **`ios-arm64/FFmpegKit.framework/FFmpegKit`** | **1.05 MB**（`1,099,824` bytes，单架构 `arm64`） |
+| **`ios-arm64_x86_64-simulator/FFmpegKit.framework/FFmpegKit`** | **2.20 MB**（`2,304,328` bytes，通用胖二进制：`arm64` ~1.04 MB + `x86_64` ~1.12 MB） |
+| **整个 `output/FFmpegKit.xcframework`（全部切片总计）** | **3.7 MB** |
+| **导出符号数量（`nm -gU`）** | 仅纯 Swift 符号，**`arm64` 与 `x86_64` 均 0 个 FFmpeg/C 符号泄漏** |
 | **动态库依赖（`otool -L`）** | 仅依赖 iOS 系统库（`Foundation`、`libz.1.dylib`、`libSystem`、`libswift*`） |
 | **实测通过格式（iOS 18 Simulator）** | `WAV`、`AIFF`、`CAF (ALAC)`、`FLAC`、`M4A (AAC)`、`MP2`、`OGG (Opus)`、`MP4` 视频音轨、`MKV` 视频音轨 |
 

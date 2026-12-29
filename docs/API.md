@@ -3,7 +3,7 @@
 本文档说明 `FFmpegKit.xcframework` 对外提供的全部 Swift 接口，以及与 [LibWhisper.swift](../LibWhisper.swift) 对接的标准用法。
 
 - **模块名称**：`FFmpegKit`
-- **最低系统版本**：iOS 18.0（真机 `arm64` + 模拟器 `arm64`）
+- **最低系统版本**：iOS 18.0（真机 `arm64` + 模拟器 `arm64` / `x86_64`）
 - **链接方式**：Dynamic XCFramework（支持 Module Stability / Swift 6）
 
 ---

@@ -26,5 +26,5 @@ bash scripts/build_all.sh
 bash scripts/verify_xcframework.sh
 ```
 
-构建产物位于 `output/FFmpegKit.xcframework`（单架构二进制仅 **~1.05 MB**，双切片总计 **2.4 MB**）。
+构建产物位于 `output/FFmpegKit.xcframework`（真机 `ios-arm64` 仅 **~1.05 MB**，模拟器 `ios-arm64_x86_64-simulator` 为 **~2.20 MB**，整个 XCFramework 总计 **3.7 MB**）。
 

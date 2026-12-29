@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 交叉编译精简裁剪版 FFmpeg 5.1.11（仅 iOS 18+ arm64 真机与 arm64 模拟器）
+# 交叉编译精简裁剪版 FFmpeg 5.1.11（iOS 18+ arm64 真机 + arm64/x86_64 模拟器）
 
 set -euo pipefail
 
@@ -29,10 +29,10 @@ resolve_ffmpeg_source() {
 
 build_ffmpeg_slice() {
     local sdk="$1"              # iphoneos | iphonesimulator
-    local min_ver_flag="$2"     # -miphoneos-version-min=18.0 | -mios-simulator-version-min=18.0
-    local src_dir="$3"
+    local arch="$2"             # arm64 | x86_64
+    local min_ver_flag="$3"     # -miphoneos-version-min=18.0 | -mios-simulator-version-min=18.0
+    local src_dir="$4"
 
-    local arch="arm64"
     local slice_name="${sdk}-${arch}"
     local build_dir="${FFMPEG_BUILD_ROOT}/${slice_name}"
     local install_dir="${FFMPEG_INSTALL_ROOT}/${slice_name}"
@@ -76,6 +76,12 @@ build_ffmpeg_slice() {
         -isysroot "${sdk_path}"
     )
 
+    local extra_configure_flags=()
+    if [[ "${arch}" == "x86_64" ]]; then
+        # Intel 模拟器无需依赖外部 nasm/yasm 汇编器
+        extra_configure_flags+=(--disable-x86asm)
+    fi
+
     pushd "${build_dir}" >/dev/null
 
     "${src_dir}/configure" \
@@ -92,6 +98,7 @@ build_ffmpeg_slice() {
         --extra-cflags="${cflags[*]}" \
         --extra-ldflags="${ldflags[*]}" \
         "${FFMPEG_CONFIGURE_FLAGS[@]}" \
+        "${extra_configure_flags[@]}" \
         > configure.log 2>&1 || {
             echo "错误：configure 失败 [${slice_name}]，最后 40 行日志：" >&2
             tail -n 40 configure.log >&2
@@ -115,7 +122,21 @@ build_ffmpeg_slice() {
 SRC_DIR="$(resolve_ffmpeg_source)"
 echo "==> 使用 FFmpeg 源码目录：${SRC_DIR}"
 
-build_ffmpeg_slice "iphoneos" "-miphoneos-version-min=${MIN_IOS_VERSION}" "${SRC_DIR}"
-build_ffmpeg_slice "iphonesimulator" "-mios-simulator-version-min=${MIN_IOS_VERSION}" "${SRC_DIR}"
+# 可选通过环境变量 SKIP_EXISTING=1 跳过已编译好的架构（加速增量构建）
+maybe_build_slice() {
+    local sdk="$1"
+    local arch="$2"
+    local min_ver_flag="$3"
+    local install_dir="${FFMPEG_INSTALL_ROOT}/${sdk}-${arch}"
+    if [[ "${SKIP_EXISTING:-0}" == "1" && -f "${install_dir}/lib/libavformat.a" ]]; then
+        echo "==> 跳过已编译架构 [${sdk}-${arch}]"
+        return
+    fi
+    build_ffmpeg_slice "${sdk}" "${arch}" "${min_ver_flag}" "${SRC_DIR}"
+}
+
+maybe_build_slice "iphoneos" "arm64" "-miphoneos-version-min=${MIN_IOS_VERSION}"
+maybe_build_slice "iphonesimulator" "arm64" "-mios-simulator-version-min=${MIN_IOS_VERSION}"
+maybe_build_slice "iphonesimulator" "x86_64" "-mios-simulator-version-min=${MIN_IOS_VERSION}"
 
 echo "==> 全部 FFmpeg 架构静态库编译完成。"

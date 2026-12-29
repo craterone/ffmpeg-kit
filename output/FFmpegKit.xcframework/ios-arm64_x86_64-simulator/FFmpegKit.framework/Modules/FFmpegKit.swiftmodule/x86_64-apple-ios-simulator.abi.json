@@ -1,0 +1,3419 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "FFmpegKit",
+    "printedName": "FFmpegKit",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "FFmpegKit"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AudioFileInfo",
+        "printedName": "AudioFileInfo",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "url",
+            "printedName": "url",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV3url10Foundation3URLVvp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV3url10Foundation3URLVvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV3url10Foundation3URLVvg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV3url10Foundation3URLVvg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "duration",
+            "printedName": "duration",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV8durationSdvp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV8durationSdvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV8durationSdvg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV8durationSdvg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sampleRate",
+            "printedName": "sampleRate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV10sampleRateSivp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV10sampleRateSivp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV10sampleRateSivg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV10sampleRateSivg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "channels",
+            "printedName": "channels",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV8channelsSivp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV8channelsSivp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV8channelsSivg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV8channelsSivg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "bitRate",
+            "printedName": "bitRate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int64",
+                "printedName": "Swift.Int64",
+                "usr": "s:s5Int64V"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV7bitRates5Int64Vvp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV7bitRates5Int64Vvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int64",
+                    "printedName": "Swift.Int64",
+                    "usr": "s:s5Int64V"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV7bitRates5Int64Vvg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV7bitRates5Int64Vvg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "fileSize",
+            "printedName": "fileSize",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int64",
+                "printedName": "Swift.Int64",
+                "usr": "s:s5Int64V"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV8fileSizes5Int64Vvp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV8fileSizes5Int64Vvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int64",
+                    "printedName": "Swift.Int64",
+                    "usr": "s:s5Int64V"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV8fileSizes5Int64Vvg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV8fileSizes5Int64Vvg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "audioStreamIndex",
+            "printedName": "audioStreamIndex",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV16audioStreamIndexSivp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV16audioStreamIndexSivp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV16audioStreamIndexSivg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV16audioStreamIndexSivg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "codecName",
+            "printedName": "codecName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV9codecNameSSvp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV9codecNameSSvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV9codecNameSSvg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV9codecNameSSvg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "formatName",
+            "printedName": "formatName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV10formatNameSSvp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV10formatNameSSvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV10formatNameSSvg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV10formatNameSSvg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sampleFormatName",
+            "printedName": "sampleFormatName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV16sampleFormatNameSSvp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV16sampleFormatNameSSvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV16sampleFormatNameSSvg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV16sampleFormatNameSSvg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(url:duration:sampleRate:channels:bitRate:fileSize:audioStreamIndex:codecName:formatName:sampleFormatName:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AudioFileInfo",
+                "printedName": "FFmpegKit.AudioFileInfo",
+                "usr": "s:9FFmpegKit13AudioFileInfoV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int64",
+                "printedName": "Swift.Int64",
+                "usr": "s:s5Int64V"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int64",
+                "printedName": "Swift.Int64",
+                "usr": "s:s5Int64V"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9FFmpegKit13AudioFileInfoV3url8duration10sampleRate8channels03bitI08fileSize16audioStreamIndex9codecName06formatR00h6FormatR0AC10Foundation3URLV_SdS2is5Int64VARSiS3Stcfc",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV3url8duration10sampleRate8channels03bitI08fileSize16audioStreamIndex9codecName06formatR00h6FormatR0AC10Foundation3URLV_SdS2is5Int64VARSiS3Stcfc",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "formattedDuration",
+            "printedName": "formattedDuration",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV17formattedDurationSSvp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV17formattedDurationSSvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV17formattedDurationSSvg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV17formattedDurationSSvg",
+                "moduleName": "FFmpegKit",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "formattedBitRate",
+            "printedName": "formattedBitRate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV16formattedBitRateSSvp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV16formattedBitRateSSvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV16formattedBitRateSSvg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV16formattedBitRateSSvg",
+                "moduleName": "FFmpegKit",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "formattedFileSize",
+            "printedName": "formattedFileSize",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV09formattedD4SizeSSvp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV09formattedD4SizeSSvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV09formattedD4SizeSSvg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV09formattedD4SizeSSvg",
+                "moduleName": "FFmpegKit",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "summary",
+            "printedName": "summary",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV7summarySSvp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV7summarySSvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV7summarySSvg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV7summarySSvg",
+                "moduleName": "FFmpegKit",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "description",
+            "printedName": "description",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV11descriptionSSvp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV11descriptionSSvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV11descriptionSSvg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV11descriptionSSvg",
+                "moduleName": "FFmpegKit",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AudioFileInfo",
+                "printedName": "FFmpegKit.AudioFileInfo",
+                "usr": "s:9FFmpegKit13AudioFileInfoV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AudioFileInfo",
+                "printedName": "FFmpegKit.AudioFileInfo",
+                "usr": "s:9FFmpegKit13AudioFileInfoV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9FFmpegKit13AudioFileInfoV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV2eeoiySbAC_ACtFZ",
+            "moduleName": "FFmpegKit",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit13AudioFileInfoV9hashValueSivp",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV9hashValueSivp",
+            "moduleName": "FFmpegKit",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit13AudioFileInfoV9hashValueSivg",
+                "mangledName": "$s9FFmpegKit13AudioFileInfoV9hashValueSivg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9FFmpegKit13AudioFileInfoV4hash4intoys6HasherVz_tF",
+            "mangledName": "$s9FFmpegKit13AudioFileInfoV4hash4intoys6HasherVz_tF",
+            "moduleName": "FFmpegKit",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:9FFmpegKit13AudioFileInfoV",
+        "mangledName": "$s9FFmpegKit13AudioFileInfoV",
+        "moduleName": "FFmpegKit",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "FFmpegKit"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AudioDecodeOptions",
+        "printedName": "AudioDecodeOptions",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "targetSampleRate",
+            "printedName": "targetSampleRate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit18AudioDecodeOptionsV16targetSampleRateSivp",
+            "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV16targetSampleRateSivp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV16targetSampleRateSivg",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV16targetSampleRateSivg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV16targetSampleRateSivs",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV16targetSampleRateSivs",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV16targetSampleRateSivM",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV16targetSampleRateSivM",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "targetChannels",
+            "printedName": "targetChannels",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit18AudioDecodeOptionsV14targetChannelsSivp",
+            "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV14targetChannelsSivp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV14targetChannelsSivg",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV14targetChannelsSivg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV14targetChannelsSivs",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV14targetChannelsSivs",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV14targetChannelsSivM",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV14targetChannelsSivM",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "startTime",
+            "printedName": "startTime",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit18AudioDecodeOptionsV9startTimeSdvp",
+            "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV9startTimeSdvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV9startTimeSdvg",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV9startTimeSdvg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV9startTimeSdvs",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV9startTimeSdvs",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV9startTimeSdvM",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV9startTimeSdvM",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "duration",
+            "printedName": "duration",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Double?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit18AudioDecodeOptionsV8durationSdSgvp",
+            "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV8durationSdSgvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Double?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Double",
+                        "printedName": "Swift.Double",
+                        "usr": "s:Sd"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV8durationSdSgvg",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV8durationSdSgvg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Double?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Double",
+                        "printedName": "Swift.Double",
+                        "usr": "s:Sd"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV8durationSdSgvs",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV8durationSdSgvs",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV8durationSdSgvM",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV8durationSdSgvM",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "streamIndex",
+            "printedName": "streamIndex",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit18AudioDecodeOptionsV11streamIndexSiSgvp",
+            "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV11streamIndexSiSgvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Int?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV11streamIndexSiSgvg",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV11streamIndexSiSgvg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Int?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV11streamIndexSiSgvs",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV11streamIndexSiSgvs",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV11streamIndexSiSgvM",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV11streamIndexSiSgvM",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "whisperDefault",
+            "printedName": "whisperDefault",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AudioDecodeOptions",
+                "printedName": "FFmpegKit.AudioDecodeOptions",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit18AudioDecodeOptionsV14whisperDefaultACvpZ",
+            "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV14whisperDefaultACvpZ",
+            "moduleName": "FFmpegKit",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AudioDecodeOptions",
+                    "printedName": "FFmpegKit.AudioDecodeOptions",
+                    "usr": "s:9FFmpegKit18AudioDecodeOptionsV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV14whisperDefaultACvgZ",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV14whisperDefaultACvgZ",
+                "moduleName": "FFmpegKit",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(targetSampleRate:targetChannels:startTime:duration:streamIndex:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AudioDecodeOptions",
+                "printedName": "FFmpegKit.AudioDecodeOptions",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "hasDefaultArg": true,
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "hasDefaultArg": true,
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "hasDefaultArg": true,
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Double?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9FFmpegKit18AudioDecodeOptionsV16targetSampleRate0F8Channels9startTime8duration11streamIndexACSi_SiS2dSgSiSgtcfc",
+            "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV16targetSampleRate0F8Channels9startTime8duration11streamIndexACSi_SiS2dSgSiSgtcfc",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AudioDecodeOptions",
+                "printedName": "FFmpegKit.AudioDecodeOptions",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AudioDecodeOptions",
+                "printedName": "FFmpegKit.AudioDecodeOptions",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9FFmpegKit18AudioDecodeOptionsV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV2eeoiySbAC_ACtFZ",
+            "moduleName": "FFmpegKit",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit18AudioDecodeOptionsV9hashValueSivp",
+            "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV9hashValueSivp",
+            "moduleName": "FFmpegKit",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV9hashValueSivg",
+                "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV9hashValueSivg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9FFmpegKit18AudioDecodeOptionsV4hash4intoys6HasherVz_tF",
+            "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV4hash4intoys6HasherVz_tF",
+            "moduleName": "FFmpegKit",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:9FFmpegKit18AudioDecodeOptionsV",
+        "mangledName": "$s9FFmpegKit18AudioDecodeOptionsV",
+        "moduleName": "FFmpegKit",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "WhisperAudioData",
+        "printedName": "WhisperAudioData",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "samples",
+            "printedName": "samples",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.Float]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit16WhisperAudioDataV7samplesSaySfGvp",
+            "mangledName": "$s9FFmpegKit16WhisperAudioDataV7samplesSaySfGvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.Float]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Float",
+                        "printedName": "Swift.Float",
+                        "usr": "s:Sf"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit16WhisperAudioDataV7samplesSaySfGvg",
+                "mangledName": "$s9FFmpegKit16WhisperAudioDataV7samplesSaySfGvg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sampleRate",
+            "printedName": "sampleRate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit16WhisperAudioDataV10sampleRateSivp",
+            "mangledName": "$s9FFmpegKit16WhisperAudioDataV10sampleRateSivp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit16WhisperAudioDataV10sampleRateSivg",
+                "mangledName": "$s9FFmpegKit16WhisperAudioDataV10sampleRateSivg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "channels",
+            "printedName": "channels",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit16WhisperAudioDataV8channelsSivp",
+            "mangledName": "$s9FFmpegKit16WhisperAudioDataV8channelsSivp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit16WhisperAudioDataV8channelsSivg",
+                "mangledName": "$s9FFmpegKit16WhisperAudioDataV8channelsSivg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "info",
+            "printedName": "info",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AudioFileInfo",
+                "printedName": "FFmpegKit.AudioFileInfo",
+                "usr": "s:9FFmpegKit13AudioFileInfoV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit16WhisperAudioDataV4infoAA0D8FileInfoVvp",
+            "mangledName": "$s9FFmpegKit16WhisperAudioDataV4infoAA0D8FileInfoVvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AudioFileInfo",
+                    "printedName": "FFmpegKit.AudioFileInfo",
+                    "usr": "s:9FFmpegKit13AudioFileInfoV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit16WhisperAudioDataV4infoAA0D8FileInfoVvg",
+                "mangledName": "$s9FFmpegKit16WhisperAudioDataV4infoAA0D8FileInfoVvg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "decodedDuration",
+            "printedName": "decodedDuration",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit16WhisperAudioDataV15decodedDurationSdvp",
+            "mangledName": "$s9FFmpegKit16WhisperAudioDataV15decodedDurationSdvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit16WhisperAudioDataV15decodedDurationSdvg",
+                "mangledName": "$s9FFmpegKit16WhisperAudioDataV15decodedDurationSdvg",
+                "moduleName": "FFmpegKit",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(samples:sampleRate:channels:info:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WhisperAudioData",
+                "printedName": "FFmpegKit.WhisperAudioData",
+                "usr": "s:9FFmpegKit16WhisperAudioDataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.Float]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AudioFileInfo",
+                "printedName": "FFmpegKit.AudioFileInfo",
+                "usr": "s:9FFmpegKit13AudioFileInfoV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9FFmpegKit16WhisperAudioDataV7samples10sampleRate8channels4infoACSaySfG_S2iAA0D8FileInfoVtcfc",
+            "mangledName": "$s9FFmpegKit16WhisperAudioDataV7samples10sampleRate8channels4infoACSaySfG_S2iAA0D8FileInfoVtcfc",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:9FFmpegKit16WhisperAudioDataV",
+        "mangledName": "$s9FFmpegKit16WhisperAudioDataV",
+        "moduleName": "FFmpegKit",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AudioChunk",
+        "printedName": "AudioChunk",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "samples",
+            "printedName": "samples",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.Float]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit10AudioChunkV7samplesSaySfGvp",
+            "mangledName": "$s9FFmpegKit10AudioChunkV7samplesSaySfGvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.Float]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Float",
+                        "printedName": "Swift.Float",
+                        "usr": "s:Sf"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit10AudioChunkV7samplesSaySfGvg",
+                "mangledName": "$s9FFmpegKit10AudioChunkV7samplesSaySfGvg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "timestamp",
+            "printedName": "timestamp",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit10AudioChunkV9timestampSdvp",
+            "mangledName": "$s9FFmpegKit10AudioChunkV9timestampSdvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit10AudioChunkV9timestampSdvg",
+                "mangledName": "$s9FFmpegKit10AudioChunkV9timestampSdvg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sampleRate",
+            "printedName": "sampleRate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit10AudioChunkV10sampleRateSivp",
+            "mangledName": "$s9FFmpegKit10AudioChunkV10sampleRateSivp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit10AudioChunkV10sampleRateSivg",
+                "mangledName": "$s9FFmpegKit10AudioChunkV10sampleRateSivg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "channels",
+            "printedName": "channels",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit10AudioChunkV8channelsSivp",
+            "mangledName": "$s9FFmpegKit10AudioChunkV8channelsSivp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit10AudioChunkV8channelsSivg",
+                "mangledName": "$s9FFmpegKit10AudioChunkV8channelsSivg",
+                "moduleName": "FFmpegKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "duration",
+            "printedName": "duration",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit10AudioChunkV8durationSdvp",
+            "mangledName": "$s9FFmpegKit10AudioChunkV8durationSdvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit10AudioChunkV8durationSdvg",
+                "mangledName": "$s9FFmpegKit10AudioChunkV8durationSdvg",
+                "moduleName": "FFmpegKit",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(samples:timestamp:sampleRate:channels:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AudioChunk",
+                "printedName": "FFmpegKit.AudioChunk",
+                "usr": "s:9FFmpegKit10AudioChunkV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.Float]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9FFmpegKit10AudioChunkV7samples9timestamp10sampleRate8channelsACSaySfG_SdS2itcfc",
+            "mangledName": "$s9FFmpegKit10AudioChunkV7samples9timestamp10sampleRate8channelsACSaySfG_SdS2itcfc",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:9FFmpegKit10AudioChunkV",
+        "mangledName": "$s9FFmpegKit10AudioChunkV",
+        "moduleName": "FFmpegKit",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AudioDecoderError",
+        "printedName": "AudioDecoderError",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "invalidArgument",
+            "printedName": "invalidArgument",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FFmpegKit.AudioDecoderError.Type) -> (Swift.String) -> FFmpegKit.AudioDecoderError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> FFmpegKit.AudioDecoderError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioDecoderError",
+                        "printedName": "FFmpegKit.AudioDecoderError",
+                        "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "FFmpegKit.AudioDecoderError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioDecoderError",
+                        "printedName": "FFmpegKit.AudioDecoderError",
+                        "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9FFmpegKit17AudioDecoderErrorO15invalidArgumentyACSScACmF",
+            "mangledName": "$s9FFmpegKit17AudioDecoderErrorO15invalidArgumentyACSScACmF",
+            "moduleName": "FFmpegKit"
+          },
+          {
+            "kind": "Var",
+            "name": "fileNotFound",
+            "printedName": "fileNotFound",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FFmpegKit.AudioDecoderError.Type) -> (Foundation.URL) -> FFmpegKit.AudioDecoderError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Foundation.URL) -> FFmpegKit.AudioDecoderError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioDecoderError",
+                        "printedName": "FFmpegKit.AudioDecoderError",
+                        "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URL",
+                        "printedName": "Foundation.URL",
+                        "usr": "s:10Foundation3URLV"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "FFmpegKit.AudioDecoderError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioDecoderError",
+                        "printedName": "FFmpegKit.AudioDecoderError",
+                        "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9FFmpegKit17AudioDecoderErrorO12fileNotFoundyAC10Foundation3URLVcACmF",
+            "mangledName": "$s9FFmpegKit17AudioDecoderErrorO12fileNotFoundyAC10Foundation3URLVcACmF",
+            "moduleName": "FFmpegKit"
+          },
+          {
+            "kind": "Var",
+            "name": "openFailed",
+            "printedName": "openFailed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FFmpegKit.AudioDecoderError.Type) -> (Swift.String) -> FFmpegKit.AudioDecoderError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> FFmpegKit.AudioDecoderError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioDecoderError",
+                        "printedName": "FFmpegKit.AudioDecoderError",
+                        "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "FFmpegKit.AudioDecoderError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioDecoderError",
+                        "printedName": "FFmpegKit.AudioDecoderError",
+                        "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9FFmpegKit17AudioDecoderErrorO10openFailedyACSScACmF",
+            "mangledName": "$s9FFmpegKit17AudioDecoderErrorO10openFailedyACSScACmF",
+            "moduleName": "FFmpegKit"
+          },
+          {
+            "kind": "Var",
+            "name": "noAudioStream",
+            "printedName": "noAudioStream",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FFmpegKit.AudioDecoderError.Type) -> FFmpegKit.AudioDecoderError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AudioDecoderError",
+                    "printedName": "FFmpegKit.AudioDecoderError",
+                    "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "FFmpegKit.AudioDecoderError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioDecoderError",
+                        "printedName": "FFmpegKit.AudioDecoderError",
+                        "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9FFmpegKit17AudioDecoderErrorO02noC6StreamyA2CmF",
+            "mangledName": "$s9FFmpegKit17AudioDecoderErrorO02noC6StreamyA2CmF",
+            "moduleName": "FFmpegKit"
+          },
+          {
+            "kind": "Var",
+            "name": "unsupportedCodec",
+            "printedName": "unsupportedCodec",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FFmpegKit.AudioDecoderError.Type) -> (Swift.String) -> FFmpegKit.AudioDecoderError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> FFmpegKit.AudioDecoderError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioDecoderError",
+                        "printedName": "FFmpegKit.AudioDecoderError",
+                        "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "FFmpegKit.AudioDecoderError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioDecoderError",
+                        "printedName": "FFmpegKit.AudioDecoderError",
+                        "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9FFmpegKit17AudioDecoderErrorO16unsupportedCodecyACSScACmF",
+            "mangledName": "$s9FFmpegKit17AudioDecoderErrorO16unsupportedCodecyACSScACmF",
+            "moduleName": "FFmpegKit"
+          },
+          {
+            "kind": "Var",
+            "name": "decodeFailed",
+            "printedName": "decodeFailed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FFmpegKit.AudioDecoderError.Type) -> (Swift.String) -> FFmpegKit.AudioDecoderError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> FFmpegKit.AudioDecoderError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioDecoderError",
+                        "printedName": "FFmpegKit.AudioDecoderError",
+                        "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "FFmpegKit.AudioDecoderError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioDecoderError",
+                        "printedName": "FFmpegKit.AudioDecoderError",
+                        "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9FFmpegKit17AudioDecoderErrorO12decodeFailedyACSScACmF",
+            "mangledName": "$s9FFmpegKit17AudioDecoderErrorO12decodeFailedyACSScACmF",
+            "moduleName": "FFmpegKit"
+          },
+          {
+            "kind": "Var",
+            "name": "cancelled",
+            "printedName": "cancelled",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FFmpegKit.AudioDecoderError.Type) -> FFmpegKit.AudioDecoderError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AudioDecoderError",
+                    "printedName": "FFmpegKit.AudioDecoderError",
+                    "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "FFmpegKit.AudioDecoderError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioDecoderError",
+                        "printedName": "FFmpegKit.AudioDecoderError",
+                        "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9FFmpegKit17AudioDecoderErrorO9cancelledyA2CmF",
+            "mangledName": "$s9FFmpegKit17AudioDecoderErrorO9cancelledyA2CmF",
+            "moduleName": "FFmpegKit"
+          },
+          {
+            "kind": "Var",
+            "name": "outOfMemory",
+            "printedName": "outOfMemory",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FFmpegKit.AudioDecoderError.Type) -> FFmpegKit.AudioDecoderError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AudioDecoderError",
+                    "printedName": "FFmpegKit.AudioDecoderError",
+                    "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "FFmpegKit.AudioDecoderError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioDecoderError",
+                        "printedName": "FFmpegKit.AudioDecoderError",
+                        "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9FFmpegKit17AudioDecoderErrorO11outOfMemoryyA2CmF",
+            "mangledName": "$s9FFmpegKit17AudioDecoderErrorO11outOfMemoryyA2CmF",
+            "moduleName": "FFmpegKit"
+          },
+          {
+            "kind": "Var",
+            "name": "errorDescription",
+            "printedName": "errorDescription",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit17AudioDecoderErrorO16errorDescriptionSSSgvp",
+            "mangledName": "$s9FFmpegKit17AudioDecoderErrorO16errorDescriptionSSSgvp",
+            "moduleName": "FFmpegKit",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit17AudioDecoderErrorO16errorDescriptionSSSgvg",
+                "mangledName": "$s9FFmpegKit17AudioDecoderErrorO16errorDescriptionSSSgvg",
+                "moduleName": "FFmpegKit",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AudioDecoderError",
+                "printedName": "FFmpegKit.AudioDecoderError",
+                "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AudioDecoderError",
+                "printedName": "FFmpegKit.AudioDecoderError",
+                "usr": "s:9FFmpegKit17AudioDecoderErrorO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9FFmpegKit17AudioDecoderErrorO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s9FFmpegKit17AudioDecoderErrorO2eeoiySbAC_ACtFZ",
+            "moduleName": "FFmpegKit",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:9FFmpegKit17AudioDecoderErrorO",
+        "mangledName": "$s9FFmpegKit17AudioDecoderErrorO",
+        "moduleName": "FFmpegKit",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "LocalizedError",
+            "printedName": "LocalizedError",
+            "usr": "s:10Foundation14LocalizedErrorP",
+            "mangledName": "$s10Foundation14LocalizedErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "FFmpegKit"
+      },
+      {
+        "kind": "Import",
+        "name": "FFmpegKitInternal",
+        "printedName": "FFmpegKitInternal",
+        "declKind": "Import",
+        "moduleName": "FFmpegKit",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FFmpegAudioDecoder",
+        "printedName": "FFmpegAudioDecoder",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "ffmpegVersion",
+            "printedName": "ffmpegVersion",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9FFmpegKit0A12AudioDecoderO13ffmpegVersionSSvpZ",
+            "mangledName": "$s9FFmpegKit0A12AudioDecoderO13ffmpegVersionSSvpZ",
+            "moduleName": "FFmpegKit",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9FFmpegKit0A12AudioDecoderO13ffmpegVersionSSvgZ",
+                "mangledName": "$s9FFmpegKit0A12AudioDecoderO13ffmpegVersionSSvgZ",
+                "moduleName": "FFmpegKit",
+                "static": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "probe",
+            "printedName": "probe(url:streamIndex:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AudioFileInfo",
+                "printedName": "FFmpegKit.AudioFileInfo",
+                "usr": "s:9FFmpegKit13AudioFileInfoV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9FFmpegKit0A12AudioDecoderO5probe3url11streamIndexAA0C8FileInfoV10Foundation3URLV_SiSgtKFZ",
+            "mangledName": "$s9FFmpegKit0A12AudioDecoderO5probe3url11streamIndexAA0C8FileInfoV10Foundation3URLV_SiSgtKFZ",
+            "moduleName": "FFmpegKit",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "decodeForWhisper",
+            "printedName": "decodeForWhisper(url:options:onProgress:shouldAbort:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WhisperAudioData",
+                "printedName": "FFmpegKit.WhisperAudioData",
+                "usr": "s:9FFmpegKit16WhisperAudioDataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AudioDecodeOptions",
+                "printedName": "FFmpegKit.AudioDecodeOptions",
+                "hasDefaultArg": true,
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.Double) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Double) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Double",
+                        "printedName": "Swift.Double",
+                        "usr": "s:Sd"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(() -> Swift.Bool)?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> Swift.Bool",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9FFmpegKit0A12AudioDecoderO16decodeForWhisper3url7options10onProgress11shouldAbortAA0gC4DataV10Foundation3URLV_AA0C13DecodeOptionsVySdYbcSgSbyYbcSgtKFZ",
+            "mangledName": "$s9FFmpegKit0A12AudioDecoderO16decodeForWhisper3url7options10onProgress11shouldAbortAA0gC4DataV10Foundation3URLV_AA0C13DecodeOptionsVySdYbcSgSbyYbcSgtKFZ",
+            "moduleName": "FFmpegKit",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "decodeForWhisper",
+            "printedName": "decodeForWhisper(url:options:onProgress:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WhisperAudioData",
+                "printedName": "FFmpegKit.WhisperAudioData",
+                "usr": "s:9FFmpegKit16WhisperAudioDataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AudioDecodeOptions",
+                "printedName": "FFmpegKit.AudioDecodeOptions",
+                "hasDefaultArg": true,
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.Double) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Double) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Double",
+                        "printedName": "Swift.Double",
+                        "usr": "s:Sd"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9FFmpegKit0A12AudioDecoderO16decodeForWhisper3url7options10onProgressAA0gC4DataV10Foundation3URLV_AA0C13DecodeOptionsVySdYbcSgtYaKFZ",
+            "mangledName": "$s9FFmpegKit0A12AudioDecoderO16decodeForWhisper3url7options10onProgressAA0gC4DataV10Foundation3URLV_AA0C13DecodeOptionsVySdYbcSgtYaKFZ",
+            "moduleName": "FFmpegKit",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "decodeChunks",
+            "printedName": "decodeChunks(url:chunkDuration:options:onProgress:shouldAbort:onChunk:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AudioFileInfo",
+                "printedName": "FFmpegKit.AudioFileInfo",
+                "usr": "s:9FFmpegKit13AudioFileInfoV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "hasDefaultArg": true,
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AudioDecodeOptions",
+                "printedName": "FFmpegKit.AudioDecodeOptions",
+                "hasDefaultArg": true,
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.Double) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Double) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Double",
+                        "printedName": "Swift.Double",
+                        "usr": "s:Sd"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(() -> Swift.Bool)?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> Swift.Bool",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "([Swift.Float], Swift.Double) -> Swift.Bool",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "([Swift.Float], Swift.Double)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.Float]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Float",
+                            "printedName": "Swift.Float",
+                            "usr": "s:Sf"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Double",
+                        "printedName": "Swift.Double",
+                        "usr": "s:Sd"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9FFmpegKit0A12AudioDecoderO12decodeChunks3url13chunkDuration7options10onProgress11shouldAbort0K5ChunkAA0C8FileInfoV10Foundation3URLV_SdAA0C13DecodeOptionsVySdYbcSgSbyYbcSgSbSaySfG_SdtctKFZ",
+            "mangledName": "$s9FFmpegKit0A12AudioDecoderO12decodeChunks3url13chunkDuration7options10onProgress11shouldAbort0K5ChunkAA0C8FileInfoV10Foundation3URLV_SdAA0C13DecodeOptionsVySdYbcSgSbyYbcSgSbSaySfG_SdtctKFZ",
+            "moduleName": "FFmpegKit",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "audioChunks",
+            "printedName": "audioChunks(url:chunkDuration:options:onProgress:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AsyncThrowingStream",
+                "printedName": "_Concurrency.AsyncThrowingStream<FFmpegKit.AudioChunk, any Swift.Error>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AudioChunk",
+                    "printedName": "FFmpegKit.AudioChunk",
+                    "usr": "s:9FFmpegKit10AudioChunkV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Error",
+                    "printedName": "any Swift.Error",
+                    "usr": "s:s5ErrorP"
+                  }
+                ],
+                "usr": "s:Scs"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "hasDefaultArg": true,
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AudioDecodeOptions",
+                "printedName": "FFmpegKit.AudioDecodeOptions",
+                "hasDefaultArg": true,
+                "usr": "s:9FFmpegKit18AudioDecodeOptionsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.Double) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Double) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Double",
+                        "printedName": "Swift.Double",
+                        "usr": "s:Sd"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9FFmpegKit0A12AudioDecoderO11audioChunks3url13chunkDuration7options10onProgressScsyAA0C5ChunkVs5Error_pG10Foundation3URLV_SdAA0C13DecodeOptionsVySdYbcSgtFZ",
+            "mangledName": "$s9FFmpegKit0A12AudioDecoderO11audioChunks3url13chunkDuration7options10onProgressScsyAA0C5ChunkVs5Error_pG10Foundation3URLV_SdAA0C13DecodeOptionsVySdYbcSgtFZ",
+            "moduleName": "FFmpegKit",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:9FFmpegKit0A12AudioDecoderO",
+        "mangledName": "$s9FFmpegKit0A12AudioDecoderO",
+        "moduleName": "FFmpegKit",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/congchen\/Developer\/projects\/Twig\/code\/ffmpeg-kit\/Sources\/FFmpegKit\/AudioDecodeOptions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 834,
+      "length": 6,
+      "value": "16000"
+    },
+    {
+      "filePath": "\/Users\/congchen\/Developer\/projects\/Twig\/code\/ffmpeg-kit\/Sources\/FFmpegKit\/AudioDecodeOptions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 872,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/congchen\/Developer\/projects\/Twig\/code\/ffmpeg-kit\/Sources\/FFmpegKit\/AudioDecodeOptions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 909,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/congchen\/Developer\/projects\/Twig\/code\/ffmpeg-kit\/Sources\/FFmpegKit\/FFmpegAudioDecoder.swift",
+      "kind": "BooleanLiteral",
+      "offset": 277,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/congchen\/Developer\/projects\/Twig\/code\/ffmpeg-kit\/Sources\/FFmpegKit\/FFmpegAudioDecoder.swift",
+      "kind": "FloatLiteral",
+      "offset": 7032,
+      "length": 4,
+      "value": "30.0"
+    },
+    {
+      "filePath": "\/Users\/congchen\/Developer\/projects\/Twig\/code\/ffmpeg-kit\/Sources\/FFmpegKit\/FFmpegAudioDecoder.swift",
+      "kind": "FloatLiteral",
+      "offset": 9929,
+      "length": 4,
+      "value": "30.0"
+    }
+  ]
+}
